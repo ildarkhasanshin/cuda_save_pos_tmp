@@ -38,13 +38,13 @@ class Command:
                 ed_self.bookmark(BOOKMARK_SET, bookmark_)
 
     def on_close_pre(self, ed_self):
-        path_full = ed_self.get_filename()
+        path_full = ed_self.get_prop(PROP_FN, '')
         if (self.check_tmp_dir(path_full)):
             path = self.get_path(path_full)
             self.save_pos(path, ed_self)
 
     def on_open(self, ed_self):
-        path_full = ed_self.get_filename()
+        path_full = ed_self.get_prop(PROP_FN, '')
         data_load = self.load_pos()
         bookmarks_ = []
         for path, line in data_load.items():

@@ -1,3 +1,6 @@
+2026.12.02
+[*] avoid deprecated API: get_filename
+
 2022.12.21
 [+] save bookmarks
 
